@@ -10,7 +10,7 @@ A sophisticated Virtual Assistant designed to simulate a smart ecosystem (like A
 
 ## 🚀 Tech Stack
 - Python
-- Gemini 2.0 Flash API
+- Gemini 2.5 Flash API
 - Datetime & Automation Libraries
 
 ## ⚙️ Installation
